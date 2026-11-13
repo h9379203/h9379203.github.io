@@ -5,57 +5,47 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Windows 커널 &amp; 드라이버 개발 시리즈 / Windows Kernel &amp; Driver Series — Jerome Han</title>
 <meta name="description" content="Windows OS 아키텍처부터 WDM·KMDF, 미니필터, WinDbg 디버깅까지 26편으로 정리한 커널·드라이버 개발 기술 연재. A 26-part technical series on Windows kernel and driver development.">
+<meta name="author" content="Jerome Han">
 <link rel="canonical" href="https://h9379203.github.io/writing/windows-kernel.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Windows 커널 &amp; 드라이버 개발 시리즈 / Windows Kernel &amp; Driver Series — Jerome Han">
+<meta property="og:description" content="Windows OS 아키텍처부터 WDM·KMDF, 미니필터, WinDbg 디버깅까지 26편으로 정리한 커널·드라이버 개발 기술 연재. A 26-part technical series on Windows kernel and driver development.">
+<meta property="og:url" content="https://h9379203.github.io/writing/windows-kernel.html">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
 <script src="../js/i18n.js"></script>
 </head>
 <body>
-
-<nav class="site-nav">
-  <div class="wrap">
-    <a href="../index.html" class="logo">
-      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <defs><linearGradient id="gradLogo" x1="0" y1="0" x2="24" y2="24">
-          <stop offset="0" style="stop-color:var(--teal)"/><stop offset="1" style="stop-color:var(--violet)"/>
-        </linearGradient></defs>
-        <path d="M12 2C9 2 7 5 7 8c0 2 1 3.5 2.5 4.5C7 13 5 15 5 18c0 2 1.5 3 3 3s3-1 3-3c0-1.5.5-2.5 1-3 .5.5 1 1.5 1 3 0 2 1.5 3 3 3s3-1 3-3c0-3-2-5-4.5-5.5C17 11.5 18 10 18 8c0-3-2-6-5-6z" fill="url(#gradLogo)"/>
-      </svg>
-      Jerome Han
-    </a>
-    <div class="nav-links">
-      <a href="../index.html#work">Work</a>
-      <a href="../index.html#about">About</a>
-      <a href="../writing.html">Writing</a>
-      <a href="../index.html#contact">Contact</a>
-    </div>
-    <div class="nav-end">
-      <span class="lang-toggle" role="group" aria-label="Language">
-        <span data-lang-btn="ko" role="button" tabindex="0">KO</span><span data-lang-btn="en" role="button" tabindex="0">EN</span>
-      </span>
-      <a class="nav-cta" href="https://github.com/h9379203" target="_blank" rel="noopener">GitHub ↗</a>
-    </div>
-  </div>
-</nav>
-
-<header class="detail-hero">
-  <div class="wrap">
-    <a href="../writing.html" class="back-link"><span class="lang-ko">← 모든 글</span><span class="lang-en">← All writing</span></a>
-    <span class="eyebrow"><span class="lang-ko">기술 연재 · 완결 26편</span><span class="lang-en">Tech series · 26 parts, complete</span></span>
-    <h1><span class="lang-ko">Windows 커널 &amp; 드라이버 개발 시리즈</span><span class="lang-en">Windows Kernel &amp; Driver Development Series</span></h1>
-    <p class="lede"><span class="lang-ko">Windows 운영체제가 안에서 어떻게 돌아가는지를, OS 아키텍처부터 실제 드라이버를 짜고 디버깅하는 데까지 26편으로 정리한 실무 연재입니다. 흩어진 문서와 시행착오를 한 갈래의 학습 경로로 엮는 것을 목표로 했습니다.</span><span class="lang-en">A 26-part practical series on how the Windows OS works inside — from OS architecture to actually writing and debugging a real driver. The goal was to weave scattered docs and trial-and-error into a single learning path.</span></p>
-
-    <div class="meta-row">
-      <div class="meta-item"><div class="k"><span class="lang-ko">주제</span><span class="lang-en">Topic</span></div><div class="v">Windows Kernel · Device Driver</div></div>
-      <div class="meta-item"><div class="k"><span class="lang-ko">분량</span><span class="lang-en">Length</span></div><div class="v"><span class="lang-ko">전 26편 · 완결</span><span class="lang-en">26 parts · complete</span></div></div>
-      <div class="meta-item"><div class="k"><span class="lang-ko">난이도</span><span class="lang-en">Level</span></div><div class="v"><span class="lang-ko">중급 → 심화</span><span class="lang-en">Intermediate → advanced</span></div></div>
+<a class="skip" href="#main"><span class="lang-ko">본문으로 건너뛰기</span><span class="lang-en">Skip to content</span></a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="name" href="../index.html">Jerome Han</a>
+    <nav class="top-links" aria-label="주 메뉴">
+      <a href="../index.html#work"><span class="lang-ko">작업</span><span class="lang-en">Work</span></a>
+      <a href="../writing.html" aria-current="page"><span class="lang-ko">글</span><span class="lang-en">Writing</span></a>
+      <a href="../index.html#about"><span class="lang-ko">소개</span><span class="lang-en">About</span></a>
+      <a href="../index.html#contact"><span class="lang-ko">연락</span><span class="lang-en">Contact</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="ko">한국어</button><button type="button" data-lang-btn="en">English</button>
     </div>
   </div>
 </header>
-
-<section class="tight">
-  <div class="wrap">
-    <div class="series-intro">
-      <h2 style="font-size:22px; margin-bottom:14px;"><span class="lang-ko">이 시리즈에 대하여</span><span class="lang-en">About this series</span></h2>
+<main id="main">
+<div class="strip strip-writing">
+  <div class="wrap strip-row">
+    <a href="../writing.html"><span class="lang-ko">글 목록</span><span class="lang-en">All writing</span></a>
+  </div>
+</div>
+<div class="wrap page-head">
+  <h1><span class="lang-ko">Windows 커널 &amp; 드라이버 개발 시리즈</span><span class="lang-en">Windows Kernel &amp; Driver Development Series</span></h1>
+  <p class="lede"><span class="lang-ko">Windows 운영체제가 안에서 어떻게 돌아가는지를, OS 아키텍처부터 실제 드라이버를 짜고 디버깅하는 데까지 26편으로 정리한 실무 연재입니다. 흩어진 문서와 시행착오를 한 갈래의 학습 경로로 엮는 것을 목표로 했습니다.</span><span class="lang-en">A 26-part practical series on how the Windows OS works inside — from OS architecture to actually writing and debugging a real driver. The goal was to weave scattered docs and trial-and-error into a single learning path.</span></p>
+  
+</div>
+<div class="wrap doc">
+  <article class="prose">
+<div class="series-intro"><h2><span class="lang-ko">이 시리즈에 대하여</span><span class="lang-en">About this series</span></h2>
       <p><span class="lang-ko">커널 드라이버는 잘못 짜면 시스템 전체를 멈추게 하지만, 그만큼 OS의 가장 낮은 층을 직접 다루는 강력한 영역입니다. 이 연재는 "드라이버 하나를 처음부터 짜서, 커널 디버거로 붙여 들여다볼 수 있게 되기까지"의 과정을 순서대로 밟습니다.</span><span class="lang-en">A kernel driver, written wrong, can halt the entire system — but that's exactly why it's a powerful domain that touches the lowest layer of the OS directly. This series walks, in order, the path "from writing one driver from scratch to being able to attach a kernel debugger and look inside."</span></p>
       <p><span class="lang-ko">아래는 시리즈의 전체 구성입니다. 각 회차의 본문은 순차적으로 이 사이트에 정리해 나갑니다.</span><span class="lang-en">Below is the full structure of the series. Each part's body will be added to this site over time.</span></p>
     </div>
@@ -101,31 +91,21 @@
       <div class="episode"><span class="ep-no">25</span><div><h4><span class="lang-ko">드라이버 서명과 배포</span><span class="lang-en">Driver signing and deployment</span></h4><p><span class="lang-ko">테스트 서명부터 정식 서명, 그리고 배포를 위한 요건.</span><span class="lang-en">From test signing to production signing, and the requirements for deployment.</span></p></div></div>
       <div class="episode"><span class="ep-no">26</span><div><h4><span class="lang-ko">회고 — 26편을 마치며</span><span class="lang-en">Retrospective — closing 26 parts</span></h4><p><span class="lang-ko">시리즈 전체를 관통하는 정리와, 더 깊이 파고들 다음 주제들.</span><span class="lang-en">A synthesis across the whole series, and the next topics to dig deeper into.</span></p></div></div>
     </div>
-  </div>
-</section>
-
-<section class="tight">
-  <div class="wrap">
-    <a href="ai-ethics.html" class="next-project">
-      <div>
-        <div class="k"><span class="lang-ko">다음 시리즈</span><span class="lang-en">Next series</span></div>
-        <h3><span class="lang-ko">AI 윤리 북리뷰 시리즈</span><span class="lang-en">AI Ethics Book Review Series</span></h3>
-      </div>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </a>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+  </article>
+  <aside class="aside">
+    <dl class="facts"><div><dt><span class="lang-ko">주제</span><span class="lang-en">Topic</span></dt><dd>Windows Kernel · Device Driver</dd></div><div><dt><span class="lang-ko">분량</span><span class="lang-en">Length</span></dt><dd><span class="lang-ko">전 26편 · 완결</span><span class="lang-en">26 parts · complete</span></dd></div><div><dt><span class="lang-ko">난이도</span><span class="lang-en">Level</span></dt><dd><span class="lang-ko">중급 → 심화</span><span class="lang-en">Intermediate → advanced</span></dd></div></dl>
+    
+  </aside>
+</div>
+<div class="wrap">
+  <a class="next" href="ai-ethics.html"><span class="next-label"><span class="lang-ko">다음 글</span><span class="lang-en">Next</span></span><span class="next-title"><span class="lang-ko">AI 윤리 북리뷰 시리즈</span><span class="lang-en">AI ethics book reviews</span></span></a>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-row">
     <span>© 2026 Jerome Han</span>
-    <div class="foot-links">
-      <a href="https://github.com/h9379203" target="_blank" rel="noopener">GitHub</a>
-      <a href="../writing.html">Writing</a>
-      <a href="mailto:h9379203@gmail.com">Contact</a>
-    </div>
+    <span class="foot-links"><a href="https://github.com/h9379203">GitHub</a><a href="mailto:h9379203@gmail.com">h9379203@gmail.com</a></span>
   </div>
 </footer>
-
 </body>
 </html>

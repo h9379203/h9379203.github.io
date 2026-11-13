@@ -5,57 +5,48 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>LLM Wiki — Second Brain × Obsidian × Claude · Jerome Han</title>
 <meta name="description" content="Second Brain 이론과 Obsidian, Claude를 결합한 5단계 에이전트 파이프라인 기반 팀 지식 위키. A team knowledge wiki driven by a 5-stage agent pipeline.">
+<meta name="author" content="Jerome Han">
 <link rel="canonical" href="https://h9379203.github.io/projects/llm-wiki.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LLM Wiki — Second Brain × Obsidian × Claude · Jerome Han">
+<meta property="og:description" content="Second Brain 이론과 Obsidian, Claude를 결합한 5단계 에이전트 파이프라인 기반 팀 지식 위키. A team knowledge wiki driven by a 5-stage agent pipeline.">
+<meta property="og:url" content="https://h9379203.github.io/projects/llm-wiki.html">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
 <script src="../js/i18n.js"></script>
 </head>
 <body>
-
-<nav class="site-nav">
-  <div class="wrap">
-    <a href="../index.html" class="logo">
-      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <defs><linearGradient id="gradLogo" x1="0" y1="0" x2="24" y2="24">
-          <stop offset="0" style="stop-color:var(--teal)"/><stop offset="1" style="stop-color:var(--violet)"/>
-        </linearGradient></defs>
-        <path d="M12 2C9 2 7 5 7 8c0 2 1 3.5 2.5 4.5C7 13 5 15 5 18c0 2 1.5 3 3 3s3-1 3-3c0-1.5.5-2.5 1-3 .5.5 1 1.5 1 3 0 2 1.5 3 3 3s3-1 3-3c0-3-2-5-4.5-5.5C17 11.5 18 10 18 8c0-3-2-6-5-6z" fill="url(#gradLogo)"/>
-      </svg>
-      Jerome Han
-    </a>
-    <div class="nav-links">
-      <a href="../index.html#work">Work</a>
-      <a href="../index.html#about">About</a>
-      <a href="../writing.html">Writing</a>
-      <a href="../index.html#contact">Contact</a>
-    </div>
-    <div class="nav-end">
-      <span class="lang-toggle" role="group" aria-label="Language">
-        <span data-lang-btn="ko" role="button" tabindex="0">KO</span><span data-lang-btn="en" role="button" tabindex="0">EN</span>
-      </span>
-      <a class="nav-cta" href="https://github.com/h9379203" target="_blank" rel="noopener">GitHub ↗</a>
-    </div>
-  </div>
-</nav>
-
-<header class="detail-hero">
-  <div class="wrap">
-    <a href="../index.html#work" class="back-link"><span class="lang-ko">← 모든 프로젝트</span><span class="lang-en">← All projects</span></a>
-    <span class="eyebrow">AI Engineering · Agent Pipeline</span>
-    <h1>LLM Wiki — Second Brain × Obsidian × Claude</h1>
-    <p class="lede"><span class="lang-ko">Second Brain 이론과 Obsidian, Claude를 결합해 팀 지식이 스스로 정리되는 위키 시스템을 만들었습니다. 사람이 손대지 않아도 문서가 수집되고, 중복이 걸러지고, 요약·링크되는 5단계 에이전트 파이프라인이 핵심입니다.</span><span class="lang-en">Combining the Second Brain method with Obsidian and Claude, I built a wiki where team knowledge organizes itself. The core is a 5-stage agent pipeline that collects documents, filters duplicates, and summarizes and links them — with no manual upkeep.</span></p>
-
-    <div class="meta-row">
-      <div class="meta-item"><div class="k">Role</div><div class="v"><span class="lang-ko">파이프라인 설계 · 평가 체계 구축</span><span class="lang-en">Pipeline design · evaluation system</span></div></div>
-      <div class="meta-item"><div class="k">Stack</div><div class="v">Claude, Obsidian, TF-IDF</div></div>
-      <div class="meta-item"><div class="k">Status</div><div class="v"><span class="lang-ko">Digital Badge Level 3 제출작</span><span class="lang-en">Digital Badge Level 3 submission</span></div></div>
+<a class="skip" href="#main"><span class="lang-ko">본문으로 건너뛰기</span><span class="lang-en">Skip to content</span></a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="name" href="../index.html">Jerome Han</a>
+    <nav class="top-links" aria-label="주 메뉴">
+      <a href="../index.html#work" aria-current="page"><span class="lang-ko">작업</span><span class="lang-en">Work</span></a>
+      <a href="../writing.html"><span class="lang-ko">글</span><span class="lang-en">Writing</span></a>
+      <a href="../index.html#about"><span class="lang-ko">소개</span><span class="lang-en">About</span></a>
+      <a href="../index.html#contact"><span class="lang-ko">연락</span><span class="lang-en">Contact</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="ko">한국어</button><button type="button" data-lang-btn="en">English</button>
     </div>
   </div>
 </header>
-
-<section class="tight">
-  <div class="wrap detail-body">
-    <div>
-      <h2><span class="lang-ko">문제</span><span class="lang-en">The problem</span></h2>
+<main id="main">
+<div class="strip layer-ai">
+  <div class="wrap strip-row">
+    <a href="../index.html#layer-ai"><span class="lang-ko">AI 시스템 층의 작업</span><span class="lang-en">Work in the ai systems layer</span></a>
+    <span class="mini" aria-hidden="true"><span class="bar"></span><span class="bar on"></span><span class="bar"></span><span class="bar"></span></span>
+  </div>
+</div>
+<div class="wrap page-head">
+  <h1>LLM Wiki — Second Brain × Obsidian × Claude</h1>
+  <p class="lede"><span class="lang-ko">Second Brain 이론과 Obsidian, Claude를 결합해 팀 지식이 스스로 정리되는 위키 시스템을 만들었습니다. 사람이 손대지 않아도 문서가 수집되고, 중복이 걸러지고, 요약·링크되는 5단계 에이전트 파이프라인이 핵심입니다.</span><span class="lang-en">Combining the Second Brain method with Obsidian and Claude, I built a wiki where team knowledge organizes itself. The core is a 5-stage agent pipeline that collects documents, filters duplicates, and summarizes and links them — with no manual upkeep.</span></p>
+  
+</div>
+<div class="wrap doc">
+  <article class="prose">
+<h2><span class="lang-ko">문제</span><span class="lang-en">The problem</span></h2>
       <p><span class="lang-ko">팀에서 쌓이는 문서와 지식은 시간이 지날수록 흩어지고 중복됩니다. Second Brain 방법론처럼 "일단 모으고 나중에 정리한다" 식으로는 결국 아무도 정리하지 않는 문서 더미가 됩니다. 사람이 매번 정리하지 않아도 지식이 스스로 구조화되는 시스템이 필요했습니다.</span><span class="lang-en">The documents and knowledge a team accumulates scatter and duplicate over time. A "collect now, organize later" approach — as in the Second Brain method — ends up as a pile nobody ever organizes. I needed a system where knowledge structures itself without someone tidying it up each time.</span></p>
 
       <h2><span class="lang-ko">접근 — 5단계 에이전트 파이프라인</span><span class="lang-en">Approach — a 5-stage agent pipeline</span></h2>
@@ -78,47 +69,27 @@
 
       <h2><span class="lang-ko">결과</span><span class="lang-en">Result</span></h2>
       <p><span class="lang-ko">단순한 사내 도구로 시작했지만, 다섯 단계 파이프라인과 평가 체계를 갖추면서 하나의 AI Engineering 쇼케이스로 확장됐습니다. 이 프로젝트는 Digital Badge Level 3 지원의 근거 프로젝트로도 사용됐습니다.</span><span class="lang-en">It began as a simple internal tool, but with the five-stage pipeline and evaluation system it grew into an AI-engineering showcase. This project also served as the evidence project for a Digital Badge Level 3 application.</span></p>
-    </div>
-
-    <aside class="side-panel">
-      <div class="side-block">
-        <h4>Pipeline</h4>
+  </article>
+  <aside class="aside">
+    <dl class="facts"><div><dt><span class="lang-ko">역할</span><span class="lang-en">Role</span></dt><dd><span class="lang-ko">파이프라인 설계 · 평가 체계 구축</span><span class="lang-en">Pipeline design · evaluation system</span></dd></div><div><dt><span class="lang-ko">스택</span><span class="lang-en">Stack</span></dt><dd>Claude, Obsidian, TF-IDF</dd></div><div><dt><span class="lang-ko">상태</span><span class="lang-en">Status</span></dt><dd><span class="lang-ko">Digital Badge Level 3 제출작</span><span class="lang-en">Digital Badge Level 3 submission</span></dd></div></dl>
+    <section class="note"><h3 class="note-title">Pipeline</h3>
         <div class="chip-row">
           <span class="chip">Ingest</span><span class="chip">Dedup</span><span class="chip">Summarize</span><span class="chip">QA/Eval</span><span class="chip">PR/Merge</span>
-        </div>
-      </div>
-      <div class="side-block">
-        <h4>Tech Stack</h4>
+        </div></section><section class="note"><h3 class="note-title"><span class="lang-ko">기술 스택</span><span class="lang-en">Tech stack</span></h3>
         <div class="chip-row">
           <span class="chip">Claude</span><span class="chip">Obsidian</span><span class="chip">TF-IDF</span><span class="chip">Golden QA Set</span>
-        </div>
-      </div>
-    </aside>
-  </div>
-</section>
-
-<section class="tight">
-  <div class="wrap">
-    <a href="brushmate.html" class="next-project">
-      <div>
-        <div class="k"><span class="lang-ko">다음 프로젝트</span><span class="lang-en">Next project</span></div>
-        <h3><span class="lang-ko">브러쉬메이트 — 웹캠 AR 양치 코치</span><span class="lang-en">BrushMate — Webcam AR Brushing Coach</span></h3>
-      </div>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </a>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+        </div></section>
+  </aside>
+</div>
+<div class="wrap">
+  <a class="next" href="koai-verify.html"><span class="next-label"><span class="lang-ko">다음 작업</span><span class="lang-en">Next</span></span><span class="next-title"><span class="lang-ko">KoAI-Verify — AI 표시 의무 검증 SDK</span><span class="lang-en">KoAI-Verify — AI disclosure verification SDK</span></span></a>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-row">
     <span>© 2026 Jerome Han</span>
-    <div class="foot-links">
-      <a href="https://github.com/h9379203" target="_blank" rel="noopener">GitHub</a>
-      <a href="../index.html#work">Work</a>
-      <a href="mailto:h9379203@gmail.com">Contact</a>
-    </div>
+    <span class="foot-links"><a href="https://github.com/h9379203">GitHub</a><a href="mailto:h9379203@gmail.com">h9379203@gmail.com</a></span>
   </div>
 </footer>
-
 </body>
 </html>

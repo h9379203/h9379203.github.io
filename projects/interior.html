@@ -5,61 +5,48 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>나혼자만 인테리어 — 그리드 인테리어 시뮬레이터 · Jerome Han</title>
 <meta name="description" content="내 방 평면도를 그리드로 나누고 실제 사진으로 칸을 채운 뒤, 가구를 드래그로 재배치하고 AI 추천 배치까지 받아보는 개인용 인테리어 시뮬레이터. A personal interior simulator based on a grid floor plan and real photos.">
+<meta name="author" content="Jerome Han">
 <link rel="canonical" href="https://h9379203.github.io/projects/interior.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="나혼자만 인테리어 — 그리드 인테리어 시뮬레이터 · Jerome Han">
+<meta property="og:description" content="내 방 평면도를 그리드로 나누고 실제 사진으로 칸을 채운 뒤, 가구를 드래그로 재배치하고 AI 추천 배치까지 받아보는 개인용 인테리어 시뮬레이터. A personal interior simulator based on a grid floor plan and real photos.">
+<meta property="og:url" content="https://h9379203.github.io/projects/interior.html">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
 <script src="../js/i18n.js"></script>
 </head>
 <body>
-
-<nav class="site-nav">
-  <div class="wrap">
-    <a href="../index.html" class="logo">
-      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <defs><linearGradient id="gradLogo" x1="0" y1="0" x2="24" y2="24">
-          <stop offset="0" style="stop-color:var(--teal)"/><stop offset="1" style="stop-color:var(--violet)"/>
-        </linearGradient></defs>
-        <path d="M12 2C9 2 7 5 7 8c0 2 1 3.5 2.5 4.5C7 13 5 15 5 18c0 2 1.5 3 3 3s3-1 3-3c0-1.5.5-2.5 1-3 .5.5 1 1.5 1 3 0 2 1.5 3 3 3s3-1 3-3c0-3-2-5-4.5-5.5C17 11.5 18 10 18 8c0-3-2-6-5-6z" fill="url(#gradLogo)"/>
-      </svg>
-      Jerome Han
-    </a>
-    <div class="nav-links">
-      <a href="../index.html#work">Work</a>
-      <a href="../index.html#about">About</a>
-      <a href="../writing.html">Writing</a>
-      <a href="../index.html#contact">Contact</a>
-    </div>
-    <div class="nav-end">
-      <span class="lang-toggle" role="group" aria-label="Language">
-        <span data-lang-btn="ko" role="button" tabindex="0">KO</span><span data-lang-btn="en" role="button" tabindex="0">EN</span>
-      </span>
-      <a class="nav-cta" href="https://github.com/h9379203" target="_blank" rel="noopener">GitHub ↗</a>
-    </div>
-  </div>
-</nav>
-
-<header class="detail-hero">
-  <div class="wrap">
-    <a href="../index.html#work" class="back-link"><span class="lang-ko">← 모든 프로젝트</span><span class="lang-en">← All projects</span></a>
-    <span class="eyebrow">Product · Web App · AI</span>
-    <h1><span class="lang-ko">나혼자만 인테리어 — 내 방 사진으로 하는 가구 재배치</span><span class="lang-en">My-Only Interior — rearranging furniture with photos of your own room</span></h1>
-    <p class="lede"><span class="lang-ko">내 방 평면도를 그리드로 나누고, 각 칸을 실제 사진으로 채운 뒤, 웹에서 가구를 자유롭게 옮겨보고 AI 추천 배치까지 받아보는 개인용 인테리어 시뮬레이터입니다. 3D 모델링이나 실측 없이 "내가 이미 가진 가구"를 그대로 가상에서 재배치하는 데 집중했습니다.</span><span class="lang-en">A personal interior simulator: divide your room's floor plan into a grid, fill each cell with real photos, then freely move furniture on the web and even get AI-recommended layouts. It focuses on virtually rearranging "the furniture you already own" — no 3D modeling or manual measuring.</span></p>
-
-    <div class="hero-actions" style="margin-top:6px;">
-      <a href="https://github.com/hummingbike/ideal-potato" class="btn btn-primary" target="_blank" rel="noopener"><span class="lang-ko">GitHub 저장소 ↗</span><span class="lang-en">GitHub repository ↗</span></a>
-    </div>
-
-    <div class="meta-row">
-      <div class="meta-item"><div class="k">Role</div><div class="v"><span class="lang-ko">1인 기획 · 도메인 설계 · 프론트엔드</span><span class="lang-en">Solo planning · domain design · frontend</span></div></div>
-      <div class="meta-item"><div class="k">Stack</div><div class="v">Next.js, TypeScript, Supabase</div></div>
-      <div class="meta-item"><div class="k">Status</div><div class="v"><span class="lang-ko">Phase 1~4 진행 중</span><span class="lang-en">Phases 1–4 in progress</span></div></div>
+<a class="skip" href="#main"><span class="lang-ko">본문으로 건너뛰기</span><span class="lang-en">Skip to content</span></a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="name" href="../index.html">Jerome Han</a>
+    <nav class="top-links" aria-label="주 메뉴">
+      <a href="../index.html#work" aria-current="page"><span class="lang-ko">작업</span><span class="lang-en">Work</span></a>
+      <a href="../writing.html"><span class="lang-ko">글</span><span class="lang-en">Writing</span></a>
+      <a href="../index.html#about"><span class="lang-ko">소개</span><span class="lang-en">About</span></a>
+      <a href="../index.html#contact"><span class="lang-ko">연락</span><span class="lang-en">Contact</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="ko">한국어</button><button type="button" data-lang-btn="en">English</button>
     </div>
   </div>
 </header>
-
-<section class="tight">
-  <div class="wrap detail-body">
-    <div>
-      <h2><span class="lang-ko">문제 — 가구는 옮겨보기 전까지 결과를 알 수 없다</span><span class="lang-en">The problem — you can't know the result until you move the furniture</span></h2>
+<main id="main">
+<div class="strip layer-product">
+  <div class="wrap strip-row">
+    <a href="../index.html#layer-product"><span class="lang-ko">제품 층의 작업</span><span class="lang-en">Work in the products layer</span></a>
+    <span class="mini" aria-hidden="true"><span class="bar on"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span></span>
+  </div>
+</div>
+<div class="wrap page-head">
+  <h1><span class="lang-ko">나혼자만 인테리어 — 내 방 사진으로 하는 가구 재배치</span><span class="lang-en">My-Only Interior — rearranging furniture with photos of your own room</span></h1>
+  <p class="lede"><span class="lang-ko">내 방 평면도를 그리드로 나누고, 각 칸을 실제 사진으로 채운 뒤, 웹에서 가구를 자유롭게 옮겨보고 AI 추천 배치까지 받아보는 개인용 인테리어 시뮬레이터입니다. 3D 모델링이나 실측 없이 "내가 이미 가진 가구"를 그대로 가상에서 재배치하는 데 집중했습니다.</span><span class="lang-en">A personal interior simulator: divide your room's floor plan into a grid, fill each cell with real photos, then freely move furniture on the web and even get AI-recommended layouts. It focuses on virtually rearranging "the furniture you already own" — no 3D modeling or manual measuring.</span></p>
+  <p class="actions"><a href="https://github.com/hummingbike/ideal-potato" class="btn" target="_blank" rel="noopener"><span class="lang-ko">GitHub 저장소</span><span class="lang-en">GitHub repository</span></a></p>
+</div>
+<div class="wrap doc">
+  <article class="prose">
+<h2><span class="lang-ko">문제 — 가구는 옮겨보기 전까지 결과를 알 수 없다</span><span class="lang-en">The problem — you can't know the result until you move the furniture</span></h2>
       <p><span class="lang-ko">가구 배치를 바꾸고 싶을 때, 실제로 무거운 가구를 옮겨보기 전에는 결과를 가늠하기 어렵습니다. 줄자로 실측해 평면도를 손으로 그리는 과정은 번거롭고, 기존 인테리어 앱은 가구를 직접 모델링하거나 카탈로그에서 구매해야 해서 <strong>"내가 지금 가진 가구"를 그대로 반영하기가 어렵습니다.</strong></span><span class="lang-en">When you want to change a layout, it's hard to gauge the result before actually moving heavy furniture. Measuring with a tape and hand-drawing a plan is tedious, and existing interior apps make you model furniture yourself or buy from a catalog, so it's <strong>hard to reflect "the furniture I have right now."</strong></span></p>
       <p><span class="lang-ko">나혼자만 인테리어는 자취·1인 가구 규모의 방 한두 개를 대상으로, 내 방을 <strong>사진으로 찍은 그대로 가상에서 재배치</strong>해보는 가볍고 개인적인 도구를 목표로 합니다.</span><span class="lang-en">My-Only Interior targets one or two rooms at the scale of a single-person household, aiming to be a light, personal tool for <strong>rearranging your room virtually, exactly as photographed</strong>.</span></p>
 
@@ -94,56 +81,30 @@
 
       <h2><span class="lang-ko">설계에서 신경 쓴 것</span><span class="lang-en">What I cared about in the design</span></h2>
       <p><span class="lang-ko">도메인 로직을 UI에서 분리해 <code>domain/</code>(그리드·셀·레이아웃·가구 추출·추천)과 <code>ports/</code>(저장소·오브젝트 스토리지·세그멘테이션·추천의 인터페이스)로 나눴습니다. 덕분에 세그멘테이션이나 추천 엔진의 구현체를 바꿔 끼우기 쉽습니다. 특히 <strong>그리드·드래그앤드롭 캔버스는 이 프로젝트 전용 코드에 묶이지 않도록 범용 API로 설계</strong>해 다른 프로젝트에서도 재사용할 수 있게 했습니다. 사진·가구 데이터는 개인 소유 공간이므로 비공개 저장이 기본이며, 드래그·스냅 인터랙션은 입력 지연 없이 즉각 반응하도록 했습니다.</span><span class="lang-en">Domain logic is separated from the UI into <code>domain/</code> (grid, cell, layout, furniture extraction, recommendation) and <code>ports/</code> (interfaces for repository, object storage, segmentation, recommendation), making it easy to swap the segmentation or recommendation implementations. In particular, the <strong>grid and drag-and-drop canvas are designed as a general-purpose API</strong>, not tied to this project's code, so they're reusable elsewhere. Since photo and furniture data belong to a private space, private storage is the default, and drag/snap interactions respond instantly with no input lag.</span></p>
-    </div>
-
-    <aside class="side-panel">
-      <div class="side-block">
-        <h4><span class="lang-ko">저장소</span><span class="lang-en">Repository</span></h4>
-        <p style="font-size:13.5px; color:var(--ink-soft); margin:0 0 12px;"><span class="lang-ko">모노레포(<code>apps/web</code>) 구조의 Next.js 웹앱입니다.</span><span class="lang-en">A Next.js web app in a monorepo (<code>apps/web</code>) structure.</span></p>
-        <a href="https://github.com/hummingbike/ideal-potato" class="btn btn-primary" target="_blank" rel="noopener" style="width:100%; justify-content:center;"><span class="lang-ko">GitHub에서 보기 ↗</span><span class="lang-en">View on GitHub ↗</span></a>
-      </div>
-      <div class="side-block">
-        <h4><span class="lang-ko">핵심 기능</span><span class="lang-en">Key features</span></h4>
+  </article>
+  <aside class="aside">
+    <dl class="facts"><div><dt><span class="lang-ko">역할</span><span class="lang-en">Role</span></dt><dd><span class="lang-ko">1인 기획 · 도메인 설계 · 프론트엔드</span><span class="lang-en">Solo planning · domain design · frontend</span></dd></div><div><dt><span class="lang-ko">스택</span><span class="lang-en">Stack</span></dt><dd>Next.js, TypeScript, Supabase</dd></div><div><dt><span class="lang-ko">상태</span><span class="lang-en">Status</span></dt><dd><span class="lang-ko">Phase 1~4 진행 중</span><span class="lang-en">Phases 1–4 in progress</span></dd></div></dl>
+    <section class="note"><h3 class="note-title"><span class="lang-ko">저장소</span><span class="lang-en">Repository</span></h3>
+        <p><span class="lang-ko">모노레포(<code>apps/web</code>) 구조의 Next.js 웹앱입니다.</span><span class="lang-en">A Next.js web app in a monorepo (<code>apps/web</code>) structure.</span></p>
+        <a href="https://github.com/hummingbike/ideal-potato" class="text-link" target="_blank" rel="noopener"><span class="lang-ko">GitHub에서 보기</span><span class="lang-en">View on GitHub</span></a></section><section class="note"><h3 class="note-title"><span class="lang-ko">핵심 기능</span><span class="lang-en">Key features</span></h3>
         <div class="chip-row">
           <span class="chip">Grid plan</span><span class="chip">Cell photos</span><span class="chip">Segmentation</span><span class="chip">Drag rearrange</span><span class="chip">AI layout</span>
-        </div>
-      </div>
-      <div class="side-block">
-        <h4>Tech Stack</h4>
+        </div></section><section class="note"><h3 class="note-title"><span class="lang-ko">기술 스택</span><span class="lang-en">Tech stack</span></h3>
         <div class="chip-row">
           <span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Tailwind</span><span class="chip">Supabase</span><span class="chip">Canvas</span>
-        </div>
-      </div>
-      <div class="side-block">
-        <h4><span class="lang-ko">대상</span><span class="lang-en">Target</span></h4>
-        <p style="font-size:13.5px; color:var(--ink-soft); margin:0;"><span class="lang-ko">방 1~2개 규모의 자취·1인 가구. 개인용 비공개 저장이 기본입니다.</span><span class="lang-en">Single-person households with 1–2 rooms. Private personal storage by default.</span></p>
-      </div>
-    </aside>
-  </div>
-</section>
-
-<section class="tight">
-  <div class="wrap">
-    <a href="p2v-migration.html" class="next-project">
-      <div>
-        <div class="k"><span class="lang-ko">다음 프로젝트</span><span class="lang-en">Next project</span></div>
-        <h3><span class="lang-ko">P2V 마이그레이션 파이프라인</span><span class="lang-en">P2V Migration Pipeline</span></h3>
-      </div>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </a>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+        </div></section><section class="note"><h3 class="note-title"><span class="lang-ko">대상</span><span class="lang-en">Target</span></h3>
+        <p><span class="lang-ko">방 1~2개 규모의 자취·1인 가구. 개인용 비공개 저장이 기본입니다.</span><span class="lang-en">Single-person households with 1–2 rooms. Private personal storage by default.</span></p></section>
+  </aside>
+</div>
+<div class="wrap">
+  <a class="next" href="code-planets.html"><span class="next-label"><span class="lang-ko">다음 작업</span><span class="lang-en">Next</span></span><span class="next-title"><span class="lang-ko">Code Planets — iPhone 게임 21종</span><span class="lang-en">Code Planets — 21 iPhone games</span></span></a>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-row">
     <span>© 2026 Jerome Han</span>
-    <div class="foot-links">
-      <a href="https://github.com/h9379203" target="_blank" rel="noopener">GitHub</a>
-      <a href="../index.html#work">Work</a>
-      <a href="mailto:h9379203@gmail.com">Contact</a>
-    </div>
+    <span class="foot-links"><a href="https://github.com/h9379203">GitHub</a><a href="mailto:h9379203@gmail.com">h9379203@gmail.com</a></span>
   </div>
 </footer>
-
 </body>
 </html>

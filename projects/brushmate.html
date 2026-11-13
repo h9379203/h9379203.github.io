@@ -5,62 +5,49 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>브러쉬메이트(BrushMate) — 웹캠 AR 양치 코치 · Jerome Han</title>
 <meta name="description" content="칫솔 하드웨어 없이 웹캠만으로 얼굴을 인식하고 16구역 AR 양치 가이드와 덴탈리포트를 제공하는 아이용 PWA, 브러쉬메이트. A kids' PWA that coaches 16-zone brushing with just a webcam.">
+<meta name="author" content="Jerome Han">
 <link rel="canonical" href="https://h9379203.github.io/projects/brushmate.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="브러쉬메이트(BrushMate) — 웹캠 AR 양치 코치 · Jerome Han">
+<meta property="og:description" content="칫솔 하드웨어 없이 웹캠만으로 얼굴을 인식하고 16구역 AR 양치 가이드와 덴탈리포트를 제공하는 아이용 PWA, 브러쉬메이트. A kids' PWA that coaches 16-zone brushing with just a webcam.">
+<meta property="og:url" content="https://h9379203.github.io/projects/brushmate.html">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
 <script src="../js/i18n.js"></script>
 </head>
 <body>
-
-<nav class="site-nav">
-  <div class="wrap">
-    <a href="../index.html" class="logo">
-      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <defs><linearGradient id="gradLogo" x1="0" y1="0" x2="24" y2="24">
-          <stop offset="0" style="stop-color:var(--teal)"/><stop offset="1" style="stop-color:var(--violet)"/>
-        </linearGradient></defs>
-        <path d="M12 2C9 2 7 5 7 8c0 2 1 3.5 2.5 4.5C7 13 5 15 5 18c0 2 1.5 3 3 3s3-1 3-3c0-1.5.5-2.5 1-3 .5.5 1 1.5 1 3 0 2 1.5 3 3 3s3-1 3-3c0-3-2-5-4.5-5.5C17 11.5 18 10 18 8c0-3-2-6-5-6z" fill="url(#gradLogo)"/>
-      </svg>
-      Jerome Han
-    </a>
-    <div class="nav-links">
-      <a href="../index.html#work">Work</a>
-      <a href="../index.html#about">About</a>
-      <a href="../writing.html">Writing</a>
-      <a href="../index.html#contact">Contact</a>
-    </div>
-    <div class="nav-end">
-      <span class="lang-toggle" role="group" aria-label="Language">
-        <span data-lang-btn="ko" role="button" tabindex="0">KO</span><span data-lang-btn="en" role="button" tabindex="0">EN</span>
-      </span>
-      <a class="nav-cta" href="https://github.com/h9379203" target="_blank" rel="noopener">GitHub ↗</a>
-    </div>
-  </div>
-</nav>
-
-<header class="detail-hero">
-  <div class="wrap">
-    <a href="../index.html#work" class="back-link"><span class="lang-ko">← 모든 프로젝트</span><span class="lang-en">← All projects</span></a>
-    <span class="eyebrow">Product · Computer Vision · PWA</span>
-    <h1><span class="lang-ko">브러쉬메이트 — 웹캠만으로 굴러가는 AR 양치 코치</span><span class="lang-en">BrushMate — an AR brushing coach that runs on a webcam alone</span></h1>
-    <p class="lede"><span class="lang-ko">전용 스마트 칫솔이나 BLE 하드웨어 없이, 노트북·태블릿의 웹캠만으로 아이의 얼굴을 인식해 16구역 양치 가이드를 실시간으로 코칭하고, 부모에게는 덴탈리포트를 남기는 아이용 웹앱(PWA)입니다. 컴퓨터 비전 파이프라인부터 게임화 설계까지 1인으로 직접 구현했습니다.</span><span class="lang-en">A kids' web app (PWA) that — with no special smart toothbrush or BLE hardware — recognizes a child's face using only a laptop/tablet webcam, coaches a 16-zone brushing guide in real time, and leaves parents a dental report. I built everything from the computer-vision pipeline to the gamification design, solo.</span></p>
-
-    <div class="hero-actions" style="margin-top:6px;">
-      <a href="https://effective-tribble.h9379203.workers.dev/" class="btn btn-primary" target="_blank" rel="noopener"><span class="lang-ko">제품 사용해보기 ↗</span><span class="lang-en">Try the product ↗</span></a>
-      <a href="https://github.com/h9379203" class="btn btn-ghost" target="_blank" rel="noopener">GitHub</a>
-    </div>
-
-    <div class="meta-row">
-      <div class="meta-item"><div class="k">Role</div><div class="v"><span class="lang-ko">1인 기획 · 비전 파이프라인 · 프론트엔드</span><span class="lang-en">Solo planning · vision pipeline · frontend</span></div></div>
-      <div class="meta-item"><div class="k">Stack</div><div class="v">Next.js 15, MediaPipe Tasks, Supabase</div></div>
-      <div class="meta-item"><div class="k">Status</div><div class="v"><span class="lang-ko">웹 배포 · 지속 개발 중</span><span class="lang-en">Deployed · actively developed</span></div></div>
+<a class="skip" href="#main"><span class="lang-ko">본문으로 건너뛰기</span><span class="lang-en">Skip to content</span></a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="name" href="../index.html">Jerome Han</a>
+    <nav class="top-links" aria-label="주 메뉴">
+      <a href="../index.html#work" aria-current="page"><span class="lang-ko">작업</span><span class="lang-en">Work</span></a>
+      <a href="../writing.html"><span class="lang-ko">글</span><span class="lang-en">Writing</span></a>
+      <a href="../index.html#about"><span class="lang-ko">소개</span><span class="lang-en">About</span></a>
+      <a href="../index.html#contact"><span class="lang-ko">연락</span><span class="lang-en">Contact</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="ko">한국어</button><button type="button" data-lang-btn="en">English</button>
     </div>
   </div>
 </header>
-
-<section class="tight">
-  <div class="wrap detail-body">
-    <div>
-      <h2><span class="lang-ko">문제 — 아이들의 양치는 왜 늘 대충 끝날까</span><span class="lang-en">The problem — why kids' brushing always ends half-done</span></h2>
+<main id="main">
+<div class="strip layer-product">
+  <div class="wrap strip-row">
+    <a href="../index.html#layer-product"><span class="lang-ko">제품 층의 작업</span><span class="lang-en">Work in the products layer</span></a>
+    <span class="mini" aria-hidden="true"><span class="bar on"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span></span>
+  </div>
+</div>
+<div class="wrap page-head">
+  <h1><span class="lang-ko">브러쉬메이트 — 웹캠만으로 굴러가는 AR 양치 코치</span><span class="lang-en">BrushMate — an AR brushing coach that runs on a webcam alone</span></h1>
+  <p class="lede"><span class="lang-ko">전용 스마트 칫솔이나 BLE 하드웨어 없이, 노트북·태블릿의 웹캠만으로 아이의 얼굴을 인식해 16구역 양치 가이드를 실시간으로 코칭하고, 부모에게는 덴탈리포트를 남기는 아이용 웹앱(PWA)입니다. 컴퓨터 비전 파이프라인부터 게임화 설계까지 1인으로 직접 구현했습니다.</span><span class="lang-en">A kids' web app (PWA) that — with no special smart toothbrush or BLE hardware — recognizes a child's face using only a laptop/tablet webcam, coaches a 16-zone brushing guide in real time, and leaves parents a dental report. I built everything from the computer-vision pipeline to the gamification design, solo.</span></p>
+  <p class="actions"><a href="https://effective-tribble.h9379203.workers.dev/" class="btn" target="_blank" rel="noopener"><span class="lang-ko">제품 사용해보기</span><span class="lang-en">Try the product</span></a>
+      <a href="https://github.com/h9379203" class="btn btn-quiet" target="_blank" rel="noopener">GitHub</a></p>
+</div>
+<div class="wrap doc">
+  <article class="prose">
+<h2><span class="lang-ko">문제 — 아이들의 양치는 왜 늘 대충 끝날까</span><span class="lang-en">The problem — why kids' brushing always ends half-done</span></h2>
       <p><span class="lang-ko">어린이 양치 앱 대부분은 2분 타이머와 캐릭터 애니메이션에 그칩니다. 아이가 실제로 어느 치아를 닦았는지, 어디를 매번 놓치는지는 알 방법이 없습니다. 정확도를 높이는 스마트 칫솔은 전용 하드웨어를 사야 하고, 아이마다 하나씩 쥐여줘야 하며, 배터리·페어링 같은 진입 장벽이 큽니다.</span><span class="lang-en">Most kids' brushing apps stop at a two-minute timer and character animations. There's no way to know which teeth a child actually brushed or which spots they keep missing. Smart toothbrushes that improve accuracy require dedicated hardware, one per child, with battery and pairing barriers.</span></p>
       <p><span class="lang-ko">브러쉬메이트는 <strong>"이미 모두가 가진 카메라 하나로, 하드웨어 없이 여기까지 갈 수 있는가"</strong>라는 질문에서 출발했습니다. 웹캠 스트림만으로 얼굴과 손, 칫솔의 움직임을 읽어 실제 양치 구역을 추정하고, 그 데이터를 아이에게는 게임으로, 부모에게는 리포트로 되돌려줍니다.</span><span class="lang-en">BrushMate started from one question: <strong>"With just the camera everyone already has, and no hardware, how far can this go?"</strong> Using only the webcam stream, it reads face, hands, and toothbrush motion to estimate the actual brushing zone, then returns that data as a game for the child and a report for the parent.</span></p>
 
@@ -103,56 +90,30 @@
 
       <h2><span class="lang-ko">지금 상태와 방향</span><span class="lang-en">Current status and direction</span></h2>
       <p><span class="lang-ko">웹앱은 배포되어 링크로 바로 사용해볼 수 있으며, 카메라 파이프라인·게임화·PWA·가족 동기화에 이어 한국어·영어 다국어 지원과, 부모가 켜기 전엔 한 바이트도 나가지 않는 동의 기반 분석(GA4·Clarity)까지 실제로 동작하는 단계입니다. 다음은 조명·각도·다양한 아이 체형에서의 인식 안정성을 더 넓게 검증하고, 진짜 웹푸시(주간 요약 알림)의 발송 백엔드를 붙이는 것입니다. 장기적으로는 창업 아이템으로의 확장을 염두에 두고 있습니다.</span><span class="lang-en">The web app is deployed and usable from a link, with the camera pipeline, gamification, PWA, and family sync now joined by Korean/English support and consent-gated analytics (GA4, Clarity) that send zero bytes until a parent opts in. Next up: validating recognition stability more broadly across lighting, angles, and diverse children, and adding a real web-push delivery backend for weekly summaries. Longer term, I'm considering growing it into a startup.</span></p>
-    </div>
-
-    <aside class="side-panel">
-      <div class="side-block">
-        <h4><span class="lang-ko">제품 링크</span><span class="lang-en">Product link</span></h4>
-        <p style="font-size:13.5px; color:var(--ink-soft); margin:0 0 12px;"><span class="lang-ko">브라우저에서 카메라를 허용하면 바로 체험할 수 있습니다.</span><span class="lang-en">Allow the camera in your browser to try it right away.</span></p>
-        <a href="https://effective-tribble.h9379203.workers.dev/" class="btn btn-primary" target="_blank" rel="noopener" style="width:100%; justify-content:center;"><span class="lang-ko">브러쉬메이트 열기 ↗</span><span class="lang-en">Open BrushMate ↗</span></a>
-      </div>
-      <div class="side-block">
-        <h4>Vision Stack</h4>
+  </article>
+  <aside class="aside">
+    <dl class="facts"><div><dt><span class="lang-ko">역할</span><span class="lang-en">Role</span></dt><dd><span class="lang-ko">1인 기획 · 비전 파이프라인 · 프론트엔드</span><span class="lang-en">Solo planning · vision pipeline · frontend</span></dd></div><div><dt><span class="lang-ko">스택</span><span class="lang-en">Stack</span></dt><dd>Next.js 15, MediaPipe Tasks, Supabase</dd></div><div><dt><span class="lang-ko">상태</span><span class="lang-en">Status</span></dt><dd><span class="lang-ko">웹 배포 · 지속 개발 중</span><span class="lang-en">Deployed · actively developed</span></dd></div></dl>
+    <section class="note"><h3 class="note-title"><span class="lang-ko">제품 링크</span><span class="lang-en">Product link</span></h3>
+        <p><span class="lang-ko">브라우저에서 카메라를 허용하면 바로 체험할 수 있습니다.</span><span class="lang-en">Allow the camera in your browser to try it right away.</span></p>
+        <a href="https://effective-tribble.h9379203.workers.dev/" class="text-link" target="_blank" rel="noopener"><span class="lang-ko">브러쉬메이트 열기</span><span class="lang-en">Open BrushMate</span></a></section><section class="note"><h3 class="note-title">Vision Stack</h3>
         <div class="chip-row">
           <span class="chip">FaceLandmarker</span><span class="chip">HandLandmarker</span><span class="chip">One Euro Filter</span><span class="chip">16-Zone Model</span>
-        </div>
-      </div>
-      <div class="side-block">
-        <h4>Tech Stack</h4>
+        </div></section><section class="note"><h3 class="note-title"><span class="lang-ko">기술 스택</span><span class="lang-en">Tech stack</span></h3>
         <div class="chip-row">
           <span class="chip">Next.js 15</span><span class="chip">TypeScript</span><span class="chip">Tailwind 4</span><span class="chip">zustand</span><span class="chip">Supabase</span><span class="chip">PWA</span><span class="chip">i18n</span>
-        </div>
-      </div>
-      <div class="side-block">
-        <h4><span class="lang-ko">양치 로직 근거</span><span class="lang-en">Brushing-logic basis</span></h4>
-        <p style="font-size:13.5px; color:var(--ink-soft); margin:0;"><span class="lang-ko">ADA 지침 기준 총 2분 · 구역당 목표 7초 × 16구역 ≈ 112초. 치면별 권장 스트로크(앞니 안쪽 수직, 그 외 45° 수평)를 감지해 진행 속도에 반영합니다.</span><span class="lang-en">Per ADA guidance, 2 minutes total · target 7s/zone × 16 ≈ 112s. Recommended strokes per surface (vertical on inner front teeth, 45° horizontal elsewhere) are detected and reflected in the progress rate.</span></p>
-      </div>
-    </aside>
-  </div>
-</section>
-
-<section class="tight">
-  <div class="wrap">
-    <a href="koai-verify.html" class="next-project">
-      <div>
-        <div class="k"><span class="lang-ko">다음 프로젝트</span><span class="lang-en">Next project</span></div>
-        <h3><span class="lang-ko">KoAI-Verify — AI 표시 의무 검증 SDK</span><span class="lang-en">KoAI-Verify — AI disclosure verification SDK</span></h3>
-      </div>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </a>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+        </div></section><section class="note"><h3 class="note-title"><span class="lang-ko">양치 로직 근거</span><span class="lang-en">Brushing-logic basis</span></h3>
+        <p><span class="lang-ko">ADA 지침 기준 총 2분 · 구역당 목표 7초 × 16구역 ≈ 112초. 치면별 권장 스트로크(앞니 안쪽 수직, 그 외 45° 수평)를 감지해 진행 속도에 반영합니다.</span><span class="lang-en">Per ADA guidance, 2 minutes total · target 7s/zone × 16 ≈ 112s. Recommended strokes per surface (vertical on inner front teeth, 45° horizontal elsewhere) are detected and reflected in the progress rate.</span></p></section>
+  </aside>
+</div>
+<div class="wrap">
+  <a class="next" href="interior.html"><span class="next-label"><span class="lang-ko">다음 작업</span><span class="lang-en">Next</span></span><span class="next-title"><span class="lang-ko">나혼자만 인테리어</span><span class="lang-en">My-Only Interior</span></span></a>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-row">
     <span>© 2026 Jerome Han</span>
-    <div class="foot-links">
-      <a href="https://github.com/h9379203" target="_blank" rel="noopener">GitHub</a>
-      <a href="../index.html#work">Work</a>
-      <a href="mailto:h9379203@gmail.com">Contact</a>
-    </div>
+    <span class="foot-links"><a href="https://github.com/h9379203">GitHub</a><a href="mailto:h9379203@gmail.com">h9379203@gmail.com</a></span>
   </div>
 </footer>
-
 </body>
 </html>
