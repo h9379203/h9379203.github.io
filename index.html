@@ -254,9 +254,36 @@
 <section class="wrap sec" id="research" aria-labelledby="h-res">
   <div class="sec-head reveal">
     <p class="eyebrow">04 · Research &amp; Notes</p>
-    <h2 id="h-res"><span class="lang-ko">연구·기술 기록</span><span class="lang-en">Research &amp; technical notes</span></h2>
-    <p><span class="lang-ko">학회 논문은 없습니다. 대신 직접 만들고 검증한 결과를 논문 목록처럼 정리했습니다.</span><span class="lang-en">I have no academic papers. Instead, here is work I built and verified myself, listed the way a publication list would be.</span></p>
+    <h2 id="h-res"><span class="lang-ko">연구·기술 기록과 공개 교안</span><span class="lang-en">Research, technical notes &amp; open courseware</span></h2>
+    <p><span class="lang-ko">학회 논문은 없습니다. 지금 공부하는 분야는 하루 한 단원씩 대화형 교안으로 만들어 공개하고, 직접 만들고 검증한 결과는 논문 목록처럼 정리했습니다.</span><span class="lang-en">I have no academic papers. What I'm learning now, I publish as interactive lessons, one per day. Work I built and verified myself is listed below the way a publication list would be.</span></p>
   </div>
+  <div class="study-grid" id="study">
+    <article class="study reveal">
+      <div class="study-top"><span class="study-tag">Open courseware</span><span>10 weeks · 70 days</span></div>
+      <h3><a href="https://h9379203.github.io/vision-ai-study/"><span class="lang-ko">Vision AI 70일</span><span class="lang-en">Vision AI in 70 days</span></a></h3>
+      <p><span class="lang-ko">Python 모델을 C++ 추론 엔진으로 옮기기까지. 객체 탐지, 안면인식, 위조 얼굴 탐지를 거쳐 ONNX Runtime C++과 INT8 양자화로 끝냅니다.</span><span class="lang-en">From Python models to a C++ inference engine: object detection, face recognition and anti-spoofing, ending in ONNX Runtime C++ and INT8 quantization.</span></p>
+      <ul class="study-track" aria-label="Curriculum">
+        <li><b>W1–3</b> OpenCV · PyTorch · <span class="lang-ko">전이학습</span><span class="lang-en">transfer learning</span></li>
+        <li><b>W4–5</b> <span class="lang-ko">객체 탐지</span><span class="lang-en">Detection</span> · IoU · NMS · YOLO</li>
+        <li><b>W6–7</b> ArcFace · PAD (APCER/BPCER)</li>
+        <li><b>W8–10</b> ONNX Runtime C++ · INT8 · VLM</li>
+      </ul>
+      <div class="study-foot"><span class="lang-ko">매일 08:00 한 단원 추가</span><span class="lang-en">New lesson daily at 08:00 KST</span><span class="study-links"><a href="https://github.com/h9379203/vision-ai-study">GitHub</a><a class="go" href="https://h9379203.github.io/vision-ai-study/"><span class="lang-ko">교안 열기</span><span class="lang-en">Open</span> ↗</a></span></div>
+    </article>
+    <article class="study reveal">
+      <div class="study-top"><span class="study-tag">Open courseware</span><span>8 weeks · 56 days</span></div>
+      <h3><a href="https://h9379203.github.io/cxl-systems-study/"><span class="lang-ko">CXL 시스템 SW 56일</span><span class="lang-en">CXL systems software in 56 days</span></a></h3>
+      <p><span class="lang-ko">CXL 메모리 장치를 서버에서 쓰게 해 주는 호스트 쪽 런타임·SDK·드라이버. QEMU로 CXL 장치를 에뮬레이션해 Linux VM에서 실습합니다.</span><span class="lang-en">The host-side runtime, SDK and driver interfaces that let servers use CXL memory devices, practiced on a Linux VM with QEMU-emulated CXL hardware.</span></p>
+      <ul class="study-track" aria-label="Curriculum">
+        <li><b>W1–2</b> NUMA · PCIe · CXL · cxl-cli · daxctl</li>
+        <li><b>W3–4</b> <span class="lang-ko">커널 모듈</span><span class="lang-en">Kernel modules</span> · ioctl · mmap · DMA</li>
+        <li><b>W5–6</b> DAX · <span class="lang-ko">메모리 계층화</span><span class="lang-en">tiering</span> · <span class="lang-ko">할당기</span><span class="lang-en">allocators</span></li>
+        <li><b>W7–8</b> C ABI · pybind11 · perf · ftrace</li>
+      </ul>
+      <div class="study-foot"><span class="lang-ko">매일 08:30 한 단원 추가</span><span class="lang-en">New lesson daily at 08:30 KST</span><span class="study-links"><a href="https://github.com/h9379203/cxl-systems-study">GitHub</a><a class="go" href="https://h9379203.github.io/cxl-systems-study/"><span class="lang-ko">교안 열기</span><span class="lang-en">Open</span> ↗</a></span></div>
+    </article>
+  </div>
+  <h3 class="sub-h reveal"><span class="lang-ko">기술 기록</span><span class="lang-en">Technical notes</span></h3>
   <ol class="pubs">
     <li class="pub reveal"><span class="pub-year">2026</span><div>
       <h3><span class="lang-ko">KoAI-Verify: 한국 AI 기본법 제31조 표시 의무의 자동 판정</span><span class="lang-en">KoAI-Verify: Automated checks for Korea's AI Basic Act Art. 31 disclosure duty</span></h3>
@@ -281,12 +308,6 @@
       <p class="venue"><span class="lang-ko">기술 연재 · 26편 완결</span><span class="lang-en">Technical series · 26 parts</span></p>
       <p class="abs"><span class="lang-ko">OS 아키텍처부터 WDM·KMDF, 미니필터, WinDbg 디버깅까지.</span><span class="lang-en">From OS architecture through WDM/KMDF and minifilters to WinDbg debugging.</span></p>
       <div class="pub-links"><a href="writing/windows-kernel.html">Series</a></div>
-    </div></li>
-    <li class="pub reveal"><span class="pub-year">2026 –</span><div>
-      <h3><span class="lang-ko">Vision AI 70일: Python 모델을 C++ 추론 엔진으로</span><span class="lang-en">Vision AI in 70 days: from Python models to a C++ inference engine</span></h3>
-      <p class="venue"><span class="lang-ko">학습 로그 · 진행 중</span><span class="lang-en">Study log · in progress</span></p>
-      <p class="abs"><span class="lang-ko">PyTorch 미세조정, 객체 탐지, 안면인식·위조 얼굴 탐지를 거쳐 ONNX Runtime C++ 추론과 INT8 양자화의 정확도·속도를 비교합니다. 하루 한 단원씩 커밋합니다.</span><span class="lang-en">PyTorch fine-tuning, object detection, and face recognition with anti-spoofing, ending in ONNX Runtime C++ inference and an FP32 vs INT8 accuracy/speed comparison. One lesson committed per day.</span></p>
-      <div class="pub-links"><span><span class="lang-ko">비공개 저장소</span><span class="lang-en">Private repo</span></span></div>
     </div></li>
     <li class="pub reveal"><span class="pub-year">2015</span><div>
       <h3><span class="lang-ko">항공기 비행절차 및 공역설계 프로그램</span><span class="lang-en">Flight-procedure and airspace design software</span></h3>
